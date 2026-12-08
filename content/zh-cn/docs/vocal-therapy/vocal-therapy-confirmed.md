@@ -23,7 +23,7 @@ weight: 2
 广东省广州市,广东省妇幼保健院,蒙朦,约 500 CNY/次,第一次医生建议线下，以后可网课
 广东省广州市,广东省人民医院,[葛平江]({{< ref "ge-pingjiang" >}}),挂号费 30 CNY，约 170 CNY/次，初诊约 170 CNY,4 次嗓音训练的费用约为 660 CNY
 湖南省长沙市,[中南大学湘雅二医院](https://www.xyeyy.com),[胡文倩]({{< ref "hu-wen-qian" >}}),约 200 CNY/次,
-重庆市,重庆市人民医院,[方红雁]({{< ref "fang-hong-yan" >}}),特需门诊 120 CNY/次,嗓音评估与发声矫治；科室含嗓音治疗师，具体训练费用待补充
+重庆市,重庆市人民医院,[方红雁]({{< ref "fang-hong-yan" >}}),挂号 120 CNY/次，训练 130 CNY/次,不要求易性症诊断证明及心理材料；建议挂中山院区（有动态喉镜，可评估基频），其他院区仅基础检查
 天津市,天津医科大学第二医院,黄永望,200 CNY/次,一个疗程 5 节课
 美国,UCI Health Speech Therapy,Jennifer Kim,一个疗程10节课,CPT® code 92507。
 美国,Northwestern Medicine,Jonelyn Langenstein (Chicago DT) <br> Sarah Penzell <br> Nathan Waller (Evanston),"预约电话：[312-695-8182](tel:312-695-8182) (Chicago DT) <br> [847-491-3165](tel:847-491-3165) (Evanston)",打电话时请 request to schedule with an ENT，以便后续保险报销。
