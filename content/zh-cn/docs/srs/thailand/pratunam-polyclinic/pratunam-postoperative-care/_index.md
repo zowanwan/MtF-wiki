@@ -94,13 +94,25 @@ weight: 400
 
 前三天禁食，以静脉输注葡萄糖补充能量；禁食结束后提供诊所三餐。
 
-{{< expand "展示图片：葡萄糖与三餐" >}}
+{{< expand "展示图片：输液用的葡萄糖（D5S）" >}}
 
 ![输液用的葡萄糖（D5S）](./glucose.jpg)
 
+{{< /expand >}}
+
+{{< expand "展示图片：早餐" >}}
+
 ![早餐](./breakfast.jpg)
 
+{{< /expand >}}
+
+{{< expand "展示图片：午餐" >}}
+
 ![午餐](./lunch.jpg)
+
+{{< /expand >}}
+
+{{< expand "展示图片：晚餐" >}}
 
 ![晚餐](./dinner.jpg)
 

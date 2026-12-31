@@ -88,11 +88,3 @@ weight: 200
 ## HRT 相关安排
 
 诊所**不提供 HRT 相关协助**。有需要可自行联系 Phyathai 2 医院国际部门预约 Unnop Jaisamrarn 医生，预约方式见 <https://phyathai2international.com/en/make-an-appointment>（该院提供中文翻译服务）。
-
-## 待真实经历补充
-
-以下细节欢迎按[贡献者指南]({{< ref "contributor-guide" >}})补充真实经历：
-
-- 与诊所预约、沟通的具体方式与等待时间
-- 手术报价、支付方式，以及是否包含住院、药物等费用
-- 是否需要提前停用 HRT 及相关要求
