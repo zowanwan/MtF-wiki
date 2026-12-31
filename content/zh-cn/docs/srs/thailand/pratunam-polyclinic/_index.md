@@ -10,6 +10,13 @@ weight: 100
 
 {{< /notice >}}
 
+{{< notice warning "必看，必看" >}}
+
+- **如果要去水门做手术，请先看[我的感染图（感染篇）]({{< ref "pratunam-infection" >}})再决定要不要去。**
+- 另见[【必看】去水门前的重要提醒]({{< ref "pratunam-important-notice" >}})，内含伤口感染与恢复期外观实拍，务必先看再作决定。
+
+{{< /notice >}}
+
 医生姓名：Thep Vechavisit（帖·威查逸）
 
 所在诊所：水门综合诊所（Pratunam Poly Clinic，又译为 Pratunamkarphet / ประตูน้ำโพลีคลินิก），位于泰国曼谷水门地区。
@@ -87,9 +94,11 @@ weight: 100
 
 ## 就诊流程
 
+- [【必看】去水门前的重要提醒]({{< ref "pratunam-important-notice" >}})
 - [【术前】入诊所准备]({{< ref "pratunam-preoperative-preparation" >}})
 - [【术中】手术过程与病房环境]({{< ref "pratunam-hospitalization" >}})
 - [【术后】术后护理与缺点]({{< ref "pratunam-postoperative-care" >}})
+  - [感染篇｜伤口感染实拍]({{< ref "pratunam-infection" >}})
 - [【总结】术后评价]({{< ref "pratunam-postoperative-evaluation" >}})
 
 ## 注意事项
